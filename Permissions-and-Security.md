@@ -122,14 +122,6 @@ with per-step verification (see `plan_audit`). It is not how a plan is proposed.
 These are refused in **every** mode — full-auto included — and no escalation
 grant unlocks them.
 
-> **Exception: `AGENT8088_DISPOSABLE_CONTAINER=1`.** This environment variable
-> is meant for throwaway benchmark containers holding no user data. It turns off
-> the credential-file floor, the shell-startup-file floor, the destructive-git
-> check, and the pipe-to-shell (`curl | sh`) patterns (`engine.py`:
-> `_is_sensitive_path`, `_is_shell_startup_file`, `_dangerous_git_args`, the
-> unrecoverable-command check). Never set it on a machine with real credentials
-> or history.
-
 ### 1. Credential files
 
 Blocked for both reading and writing, matched on filename *and* anywhere in the
