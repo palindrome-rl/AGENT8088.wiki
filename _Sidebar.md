@@ -1,6 +1,6 @@
 <!-- agent8088-v1.2:start -->
 
-### Agent8088 v1.3
+### Agent8088 v1.4
 
 **Start here**
 
@@ -32,6 +32,6 @@
 - [Testing and Verification](Testing-and-Verification)
 - [Contributing](Contributing)
 
-[Version 1.2 branch](https://github.com/palindrome-rl/AGENT8088/tree/AGENT8088-v1.3)
+[Version 1.2 branch](https://github.com/palindrome-rl/AGENT8088/tree/AGENT8088-v1.4)
 
 <!-- agent8088-v1.2:end -->

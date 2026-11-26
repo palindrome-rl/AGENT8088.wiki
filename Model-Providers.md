@@ -255,4 +255,4 @@ and the remaining keys for parallelism and token limits. See the
 
 ---
 
-*Source of truth: [`docs/wiki/`](https://github.com/palindrome-rl/AGENT8088/tree/AGENT8088-v1.3/docs/wiki) in the main repository. Edits here are overwritten by the next sync.*
+*Source of truth: [`docs/wiki/`](https://github.com/palindrome-rl/AGENT8088/tree/AGENT8088-v1.4/docs/wiki) in the main repository. Edits here are overwritten by the next sync.*

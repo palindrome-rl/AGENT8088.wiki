@@ -4,8 +4,8 @@
 
 # Agent8088 Wiki
 
-> **Agent8088 v1.3 documentation.** These pages describe the public
-> `AGENT8088-v1.3` branch and are published to its repository wiki.
+> **Agent8088 v1.4 documentation.** These pages describe the public
+> `AGENT8088-v1.4` branch and are published to its repository wiki.
 
 Complete reference for Agent8088 — a local-first AI agent with fine-tuned tool
 calling, an enforced permission layer, OS-level sandboxing, MCP in both
@@ -130,4 +130,4 @@ and the OpenRouter/litellm alternatives.
 
 ---
 
-*Source of truth: [`docs/wiki/`](https://github.com/palindrome-rl/AGENT8088/tree/AGENT8088-v1.3/docs/wiki) in the main repository. Edits here are overwritten by the next sync.*
+*Source of truth: [`docs/wiki/`](https://github.com/palindrome-rl/AGENT8088/tree/AGENT8088-v1.4/docs/wiki) in the main repository. Edits here are overwritten by the next sync.*

@@ -79,7 +79,7 @@ live state is shown.
 Read the named stage and the last command output before retrying. The full
 installation log is `%LOCALAPPDATA%\agent8088\install.log` on Windows or
 `~/.agent8088/install.log` on macOS/Linux, under `AGENT8088_HOME` if configured.
-Re-run the [same public v1.3 installation command](Getting-Started#install)
+Re-run the [same public v1.4 installation command](Getting-Started#install)
 to resume. Do not delete your configuration, memory, or entire installation home.
 
 The installer checks that the installed command can run `--version` before
@@ -97,8 +97,8 @@ cannot be installed or launched, use the current PowerShell window:
 
 ```powershell
 $env:AGENT8088_SKIP_TERMINAL_CHECK = "1"
-$env:AGENT8088_BRANCH = "AGENT8088-v1.3"
-iex (irm https://raw.githubusercontent.com/palindrome-rl/AGENT8088/AGENT8088-v1.3/install.ps1)
+$env:AGENT8088_BRANCH = "AGENT8088-v1.4"
+iex (irm https://raw.githubusercontent.com/palindrome-rl/AGENT8088/AGENT8088-v1.4/install.ps1)
 ```
 
 The override only bypasses the terminal-host check, not antivirus or Windows
@@ -517,4 +517,4 @@ dependency or build failure; do not assume either cause without the job log.
 
 ---
 
-*Source of truth: [`docs/wiki/`](https://github.com/palindrome-rl/AGENT8088/tree/AGENT8088-v1.3/docs/wiki) in the main repository. Edits here are overwritten by the next sync.*
+*Source of truth: [`docs/wiki/`](https://github.com/palindrome-rl/AGENT8088/tree/AGENT8088-v1.4/docs/wiki) in the main repository. Edits here are overwritten by the next sync.*
